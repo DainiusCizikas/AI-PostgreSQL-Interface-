@@ -1,16 +1,4 @@
-from dotenv import load_dotenv
-from ai_engine import get_sql_from_ai
-from query_executor import run_query
-
-load_dotenv()
-
-def execute_query(user_query):
-
-    sql_query = get_sql_from_ai(user_query)
-
-    result_of_query = run_query(sql_query)
-
-    return result_of_query
+from query_executor import execute_query
 
 if __name__ == "__main__":
 

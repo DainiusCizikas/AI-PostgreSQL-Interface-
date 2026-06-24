@@ -1,6 +1,6 @@
 import streamlit as st
 from ai_engine import get_sql_from_ai
-from main import execute_query
+from query_executor import execute_query
 
 # Page Configuration
 st.set_page_config(page_title="FP&A AI Assistant", layout="wide")
