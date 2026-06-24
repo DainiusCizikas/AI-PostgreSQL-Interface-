@@ -26,6 +26,3 @@ def generate_financial_data(records=500):
     df = pd.DataFrame(data)
     df.to_csv('financial_actuals.csv', index=False)
     print("CSV Created! 500 rows of fake FP&A data are ready.")
-
-if __name__ == "__main__":
-    generate_financial_data()

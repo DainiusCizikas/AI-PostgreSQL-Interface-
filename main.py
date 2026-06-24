@@ -4,21 +4,27 @@ from query_executor import run_query
 
 load_dotenv()
 
-def execute_query():
+def execute_query(user_query):
+
+    sql_query = get_sql_from_ai(user_query)
+
+    result_of_query = run_query(sql_query)
+
+    return result_of_query
+
+if __name__ == "__main__":
+
     print("Type your question about the 'financial_actuals' table or 'q' to quit")
 
     while True:
-        user_query = input("Type your question: ")
-
-        if user_query.lower() in ["q", "quit", "exit"]:
+        query = input("Type here your question or q to quit: ")
+        if query.lower() in ["q", "quit", "exit"]:
             print("Quitting...")
             break
 
-        sql_query = get_sql_from_ai(user_query)
+        result = execute_query(query)
 
-        result = run_query(sql_query)
-
-        if isinstance(result, str):  # This catches errors
+        if isinstance(result, str):
             print(f"Something went wrong: {result}")
         else:
             if result.empty:
@@ -27,6 +33,3 @@ def execute_query():
                 print("\n--- Results ---")
                 print(result)
                 print("----------------")
-
-if __name__ == "__main__":
-    execute_query()

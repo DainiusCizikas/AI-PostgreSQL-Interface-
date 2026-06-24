@@ -9,7 +9,7 @@ api_key = os.getenv("GEMINI_API_KEY")
 client = Client(api_key=api_key)
 
 def get_sql_from_ai(user_query):
-    model = "gemini-2.5-flash"
+    model = "gemini-3.1-flash-lite"
 
     config = types.GenerateContentConfig(system_instruction = """
     You are an FP&A SQL Assistant. 
