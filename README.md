@@ -1,14 +1,14 @@
 # AI interface for PostgreSQL databases
 
-An interface designed to bridge the gap between finance professionals and raw accounting data. This application translates plain-English financial queries into accurate PostgreSQL queries and displays the results in a dashboard.
+An interface designed to bridge the gap between managers and accounting or financial data. This application translates plain-English financial queries into accurate PostgreSQL queries and displays the results in a dashboard.
 
-Built using Python, Streamlit, and the Google Gemini API, it eliminates the need for manual data extraction or specialized SQL knowledge for everyday financial reporting.
+Built using Python, Streamlit, and the Google Gemini API, it eliminates the need for manual data extraction or specialized SQL knowledge for everyday financial analysis.
 
 ---
 
 ## Features
 
-* Natural Language to SQL: Translates complex accounting queries (e.g., "What was our total IT spend in Q4 2025?") into valid PostgreSQL commands.
+* Natural Language to SQL: Translates accounting queries (e.g., "What was our total IT spend in Q4 2025?") into SQL commands.
 * UI: A simple dashboard featuring tabular data formatting, and explicit, user-friendly database constraint alerts.
 
 ---
